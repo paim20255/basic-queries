@@ -18,3 +18,17 @@ product. Except this time, sort them in ascending order by price.
     select ProductID, ProductName, UnitPrice
     from products
     order by UnitPrice ASC;
+
+/*
+ 4. What are the products that we carry where the unit price is $7.50 or less?
+ */
+SELECT ProductID ,ProductName, UnitPrice
+FROM products
+WHERE UnitPrice <= 7.50
+order by UnitPrice desc;
+
+/*
+ 5. What are the products that we carry where we have at least 100 units on hand?
+Order them in descending order by price.
+ */
+

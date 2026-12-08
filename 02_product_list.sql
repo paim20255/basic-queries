@@ -31,8 +31,12 @@ order by UnitPrice desc;
  5. What are the products that we carry where we have at least 100 units on hand?
 Order them in descending order by price.
  */
-SELECT ProductID, ProductName, UnitPrice, UnitsOnOrder
+SELECT ProductID, ProductName, UnitPrice, UnitsInStock
 FROM products
-where UnitsOnOrder >= 100
+where UnitsInStock >= 100
 order by UnitPrice desc
+
+/*
+ 6.
+ */
 

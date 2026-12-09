@@ -44,7 +44,31 @@ those in ascending order by product name
 SELECT ProductID, ProductName, UnitPrice, UnitsInStock
 FROM products
 where UnitsInStock >= 100
-order by ProductName asc
+order by UnitPrice desc , ProductName;
+
+/*
+ 7. What are the products that we carry where we have no units on hand, but 1 or
+more units of them on backorder? Order them by product name.
+ */
+
+
+ /*
+  8.What is the name of the table that holds the types (categories) of the items
+Northwind sells?
+  */
+-- Categories
+
+/*
+ 9.Write a query that lists all of the columns and all the rows of the categories table.
+What is the category id of seafood?
+ */
+SELECT *
+FROM categories
+
+
+
+
+
 
 
 
